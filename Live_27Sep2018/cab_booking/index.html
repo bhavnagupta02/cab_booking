@@ -1,0 +1,1078 @@
+<!---- ORIGNAL ------>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+    <title>Rode Cabs</title>
+
+    <!-- Bootstrap -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+	<link href="css/style.css" rel="stylesheet">
+	<link href="css/font-awesome.min.css" rel="stylesheet">
+	<link href="css/owl.carousel.min.css" rel="stylesheet">
+	<!--<link href="css/docs.theme.min.css" rel="stylesheet">
+	<link href="css/owl.theme.default.min" rel="stylesheet">-->
+	
+	<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+  </head>
+  <body>
+  
+
+<div class="ride_trail">  
+<div class="container">
+<div class="row">
+
+<!-- Stepper -->
+<div class="main_div">
+<div class="loginr_btn">
+<a class="btn btn-mdb-color" href="#"><i class="fa fa-line-chart" aria-hidden="true"></i> New Reservation</a>
+<a class="btn btn-mdb-color navbar-right" href="#"><i class="fa fa-sign-in" aria-hidden="true"></i> Log in</a>
+</div>
+<div class="steps-form-2">
+    <div class="steps-row-2 setup-panel-2 d-flex justify-content-between">
+        <div class="steps-step-2 currentactive" id="stp1">
+  <a href="#step-1" id="BI" type="button" class="btn btn-amber btn-circle-2 waves-effect ml-0 currentactive" data-toggle="tooltip" data-placement="top" title="Pick up"><i class="fa" aria-hidden="true"></i><span class="spnper" title="Basic Information Completed">0%</span></a>
+	   </div>
+        <div class="steps-step-2 disable" id="stp2">
+            <a href="#step-2" id="PDa" type="button" class="btn btn-blue-grey btn-circle-2 waves-effect step2" data-toggle="tooltip" data-placement="top" title="Drop-off"><i class="fa" aria-hidden="true"></i><span style="display: none;" class="spnper" title="Personal Data Completed">20%</span></a>
+        </div>
+        <div class="steps-step-2 disable" id="stp3">
+            <a href="#step-3" id="TaC" type="button" class="btn btn-blue-grey btn-circle-2 waves-effect step3" data-toggle="tooltip" data-placement="top" title="Service"><i class="fa" aria-hidden="true"></i><span style="display: none;" class="spnper" title="">50%</span></a>
+        </div>
+	<div class="steps-step-2 disable" id="stp4">
+       <a href="#step-4" id="Fns" type="button" class="btn btn-blue-grey btn-circle-2 waves-effect mr-0" data-toggle="tooltip" data-placement="top" title="Airport Service"><i class="fa" aria-hidden="true"></i><span style="display: none;" class="spnper" title="">60%</span></a>
+        </div>
+
+		<div class="steps-step-2 disable" id="stp4a">
+            <a href="#step-5" id="ResOv" type="button" class="btn btn-blue-grey btn-circle-2 waves-effect mr-0" data-toggle="tooltip" data-placement="top" title="Finish"><i class="fa" aria-hidden="true"></i><span style="display: none;" class="spnper" title="">70%</span></a>
+        </div>
+
+        <div class="steps-step-2 disable" id="stp5">
+            <a href="#step-6" id="Vhcl" type="button" class="btn btn-blue-grey btn-circle-2 waves-effect mr-0" data-toggle="tooltip" data-placement="top" title="Vechile"><i class="fa" aria-hidden="true"></i><span style="display: none;" class="spnper" title="">80%</span></a>
+        </div>
+			 <div class="steps-step-2 disable" id="stp6">
+            <a href="#step-7" id="LgReg" type="button" class="btn btn-blue-grey btn-circle-2 waves-effect mr-0" data-toggle="tooltip" data-placement="top" title="Login/Register"><i class="fa" aria-hidden="true"></i><span style="display: none;" class="spnper" title="">90%</span></a>
+        </div>	
+		 <div class="steps-step-2 disable" id="stp7">
+            <a href="#step-8" id="Fins" type="button" class="btn btn-blue-grey btn-circle-2 waves-effect mr-0" data-toggle="tooltip" data-placement="top" title="Finish"><i class="fa" aria-hidden="true"></i><span style="display: none;" class="spnper" title="">100%</span></a>
+        </div>
+<!-- ---->
+		 <div class="steps-step-2 disable" id="stp8">
+            <a href="#step-9" id="Finsplus" type="button" class="btn btn-blue-grey btn-circle-2 waves-effect mr-0" data-toggle="tooltip" data-placement="top" title="Finish"><!-- <i class="fa" aria-hidden="true"></i><span style="display: none;" class="spnper" title="">100%</span> --></a>
+        </div>		
+		
+    </div>
+</div>
+</div>
+
+<!-- First Step -->
+<form class="col-sm-12" role="form" action="" method="post">
+    <div class="row setup-content-2" id="step-1">
+        <div class="col-md-12">
+		<div class="main_div">
+		<div class="inner ex_black">
+        <h2>Enter Pick up Location</h2>
+			<!-- -->
+            <div class="form-group md-form mt-3">
+			<div class="col-sm-12">
+			<div class="form-group">
+			<div class="input-group">
+			<div class="input-group-addon"><i class="fa fa-search" aria-hidden="true"></i></div>
+			<input id="pickuploc" type="text" required="required" class="form-control validate" placeholder="Enter Pickup Addresss" >
+			<div class="input-group-addon"><a href="#"><i class="fa fa-map-marker" aria-hidden="true"></i></a></div> 
+			</div>
+			</div>
+			<div class="inner_map">
+			<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d100939.98555038731!2d-122.50764052961586!3d37.7578149970474!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80859a6d00690021%3A0x4a501367f076adff!2sSan+Francisco%2C+CA%2C+USA!5e0!3m2!1sen!2sin!4v1536658847570" width="100%" height="380" frameborder="0" style="border:0" allowfullscreen></iframe>
+			</div>
+            </div>
+			</div>
+       			
+	     <div class="col-sm-12 move_btn">
+            <button id="nxtBtn-1" class="btn btn-mdb-color btn-rounded nextBtn-2 float-right" type="button">Next</button>
+			</div>
+        </div>
+		</div>
+		</div>
+	</div>
+
+<!-- Second Step -->
+<div class="row setup-content-2" id="step-2">
+   <div class="col-md-12">
+		<div class="main_div">
+		<div class="inner ex_black">
+            <h2>Enter Drop-off Location</h2>
+            <div class="form-group md-form mt-3">
+			<div class="col-sm-12">
+			<div class="form-group">
+			<div class="input-group">
+			<div class="input-group-addon"><i class="fa fa-search" aria-hidden="true"></i></div>
+			<input id="dropoffloc" type="text" required="required" class="form-control validate" placeholder="Enter Drop-off Details" >
+			<div class="input-group-addon"><a href="#"><i class="fa fa-level-down" aria-hidden="true"></i></a></div> 
+			</div>
+			</div>
+			<div class="inner_map">
+			<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d100939.98555038731!2d-122.50764052961586!3d37.7578149970474!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80859a6d00690021%3A0x4a501367f076adff!2sSan+Francisco%2C+CA%2C+USA!5e0!3m2!1sen!2sin!4v1536658847570" width="100%" height="380" frameborder="0" style="border:0" allowfullscreen></iframe>
+			</div>
+            </div>
+			</div>
+       			
+	     <div class="col-sm-12 move_btn">
+            <button id="prevBtn-1" class="btn btn-mdb-color btn-rounded prevBtn-2 float-left" type="button">Previous</button>
+            <button id="nxtBtn-2" class="btn btn-mdb-color btn-rounded nextBtn-2 float-right" type="button">Next</button>
+			</div>
+        </div>
+		</div>
+		</div>
+</div>
+
+    <!-- Fifth Step -->
+    <div class="row setup-content-2" id="step-6">
+     <div class="col-sm-12">
+	<div class="inner customlide">
+            <h3 class="vechile_custom">Select Vechile</h3>
+			
+			
+<div id="demo">
+  <div class="container-fluid">
+    <div class="row">
+        <div class="customNavigation">
+		<a class="btn prev"><i class="fa fa-caret-left"></i></a>
+		<a class="btn next"><i class="fa fa-caret-right"></i></a>
+		</div>
+        <div id="owl-demo" class="owl-carousel">
+	<!-- ITEM 1 -->
+		<div class="item">
+			<div class="inner">
+			<div class="thumb">
+			<img src="img/trafic1.png" alt="img"/>
+			</div>
+			<h3>Mercedes Benz 2018 Model Black</h3>
+			<div class="color_option">
+			<p>Color</p> <span><strong>Black</strong></span>
+			</div>
+			<div class="custom_outer_lugage">
+			<ul class="left_sec">
+			<li><i class="fa fa-user-plus" aria-hidden="true"></i></li>
+			<li>10</li>
+			</ul>
+			<ul class="navbar-right right_sec">
+			<li><i class="fa fa-suitcase" aria-hidden="true"></i></li>
+			<li>10</li>
+			</ul>
+     		</div>
+			<p>Standard sedan for a drive around the city at your service</p>
+			<h2>$2 /km</h2>
+		<a href="#">Book Now</a>
+			</div>
+		</div>
+	<!-- ITEM 2 -->
+		<div class="item">
+			<div class="inner">
+			<div class="thumb">
+			<img src="img/trafic2.png" alt="img"/>
+			</div>
+			<h3>Mercedes Benz 2015 Model Black</h3>
+			<div class="color_option">
+			<p>Color</p> <span><strong>Black</strong></span>
+			</div>
+		   <div class="custom_outer_lugage">
+			<ul class="left_sec">
+			<li><i class="fa fa-user-plus" aria-hidden="true"></i></li>
+			<li>12</li>
+			</ul>
+			<ul class="navbar-right right_sec">
+			<li><i class="fa fa-suitcase" aria-hidden="true"></i></li>
+			<li>15</li>
+			</ul>
+     		</div>
+			<p>Standard sedan for a drive around the city at your service</p>
+			<h2>$3 /km</h2>
+			<a href="#">Book Now</a>
+			</div>
+		</div>
+	<!-- ITEM 3 -->
+		<div class="item">
+			<div class="inner">
+			<div class="thumb">
+			<img src="img/trafic3.png" alt="img"/>
+			</div>
+			<h3>Mercedes Benz 2014 Model Black</h3>
+			<div class="color_option">
+			<p>Color</p> <span><strong>Black</strong></span>
+			</div>
+			<div class="custom_outer_lugage">
+			<ul class="left_sec">
+			<li><i class="fa fa-user-plus" aria-hidden="true"></i></li>
+			<li>15</li>
+			</ul>
+			<ul class="navbar-right right_sec">
+			<li><i class="fa fa-suitcase" aria-hidden="true"></i></li>
+			<li>15</li>
+			</ul>
+     		</div>
+			<p>Standard sedan for a drive around the city at your service</p>
+			<h2>Price Not Avaiable</h2>
+			<a href="#">Book Now</a>
+			</div>
+		</div>
+		
+	<!-- ITEM 4 -->
+		<div class="item">
+			<div class="inner">
+			<div class="thumb">
+			<img src="img/trafic4.png" alt="img"/>
+			</div>
+			<h3>Mercedes Benz 2015 Model Black</h3>
+			<div class="color_option">
+			<p>Color</p> <span><strong>Black</strong></span>
+			</div>
+			<div class="custom_outer_lugage">
+			<ul class="left_sec">
+			<li><i class="fa fa-user-plus" aria-hidden="true"></i></li>
+			<li>20</li>
+			</ul>
+			<ul class="navbar-right right_sec">
+			<li><i class="fa fa-suitcase" aria-hidden="true"></i></li>
+			<li>20</li>
+			</ul>
+     		</div>
+			<p>Standard sedan for a drive around the city at your service</p>
+			<h2>$8 /km</h2>
+			<a href="#">Book Now</a>
+			</div>
+		</div>
+		
+	<!-- ITEM 5 -->
+		<div class="item">
+			<div class="inner">
+			<div class="thumb">
+			<img src="img/trafic5.png" alt="img"/>
+			</div>
+			<h3>Mercedes Benz 2016 Model Black</h3>
+			<div class="color_option">
+			<p>Color</p><span><strong>Black</strong></span>
+			</div>
+			<div class="custom_outer_lugage">
+			<ul class="left_sec">
+			<li><i class="fa fa-user-plus" aria-hidden="true"></i></li>
+			<li>15</li>
+			</ul>
+			<ul class="navbar-right right_sec">
+			<li><i class="fa fa-suitcase" aria-hidden="true"></i></li>
+			<li>15</li>
+			</ul>
+     		</div>
+			<p>Standard sedan for a drive around the city at your service</p>
+			<h2>Price Not Avaiable</h2>
+			<a href="#">Book Now</a>
+			</div>
+		</div>
+		
+	<!-- ITEM 1 -->
+		<div class="item">
+			<div class="inner">
+			<div class="thumb">
+			<img src="img/trafic1.png" alt="img"/>
+			</div>
+			<h3>Mercedes Benz 2018 Model Black</h3>
+			<div class="color_option">
+			<p>Color</p><span><strong>Black</strong></span>
+			</div>
+			<div class="custom_outer_lugage">
+			<ul class="left_sec">
+			<li><i class="fa fa-user-plus" aria-hidden="true"></i></li>
+			<li>10</li>
+			</ul>
+			<ul class="navbar-right right_sec">
+			<li><i class="fa fa-suitcase" aria-hidden="true"></i></li>
+			<li>10</li>
+			</ul>
+     		</div>
+			<p>Standard sedan for a drive around the city at your service</p>
+			<h2>$2 /km</h2>
+		<a href="#">Book Now</a>
+			</div>
+		</div>
+	<!-- ITEM 2 -->
+		<div class="item">
+			<div class="inner">
+			<div class="thumb">
+			<img src="img/trafic2.png" alt="img"/>
+			</div>
+			<h3>Mercedes Benz 2015 Model Black</h3>
+			<div class="color_option">
+			<p>Color</p><span><strong>Black</strong></span>
+			</div>
+		   <div class="custom_outer_lugage">
+			<ul class="left_sec">
+			<li><i class="fa fa-user-plus" aria-hidden="true"></i></li>
+			<li>12</li>
+			</ul>
+			<ul class="navbar-right right_sec">
+			<li><i class="fa fa-suitcase" aria-hidden="true"></i></li>
+			<li>15</li>
+			</ul>
+     		</div>
+			<p>Standard sedan for a drive around the city at your service</p>
+			<h2>$3 /km</h2>
+			<a href="#">Book Now</a>
+			</div>
+		</div>
+	<!-- ITEM 3 -->
+		<div class="item">
+			<div class="inner">
+			<div class="thumb">
+			<img src="img/trafic3.png" alt="img"/>
+			</div>
+			<h3>Mercedes Benz 2014 Model Black</h3>
+			<div class="color_option">
+			<p>Color</p><span><strong>Black</strong></span>
+			</div>
+			<div class="custom_outer_lugage">
+			<ul class="left_sec">
+			<li><i class="fa fa-user-plus" aria-hidden="true"></i></li>
+			<li>15</li>
+			</ul>
+			<ul class="navbar-right right_sec">
+			<li><i class="fa fa-suitcase" aria-hidden="true"></i></li>
+			<li>15</li>
+			</ul>
+     		</div>
+			<p>Standard sedan for a drive around the city at your service</p>
+			<h2>Price Not Avaiable</h2>
+			<a href="#">Book Now</a>
+			</div>
+		</div>
+		
+	<!-- ITEM 4 -->
+		<div class="item">
+			<div class="inner">
+			<div class="thumb">
+			<img src="img/trafic4.png" alt="img"/>
+			</div>
+			<h3>Mercedes Benz 2015 Model Black</h3>
+			<div class="color_option">
+			<p>Color</p><span><strong>Black</strong></span>
+			</div>
+			<div class="custom_outer_lugage">
+			<ul class="left_sec">
+			<li><i class="fa fa-user-plus" aria-hidden="true"></i></li>
+			<li>20</li>
+			</ul>
+			<ul class="navbar-right right_sec">
+			<li><i class="fa fa-suitcase" aria-hidden="true"></i></li>
+			<li>20</li>
+			</ul>
+     		</div>
+			<p>Standard sedan for a drive around the city at your service</p>
+			<h2>$8 /km</h2>
+			<a href="#">Book Now</a>
+			</div>
+		</div>
+		
+	<!-- ITEM 5 -->
+		<div class="item">
+			<div class="inner">
+			<div class="thumb">
+			<img src="img/trafic5.png" alt="img"/>
+			</div>
+			<h3>Mercedes Benz 2016 Model Black</h3>
+			<div class="color_option">
+			<p>Color</p><span><strong>Black</strong></span>
+			</div>
+			<div class="custom_outer_lugage">
+			<ul class="left_sec">
+			<li><i class="fa fa-user-plus" aria-hidden="true"></i></li>
+			<li>15</li>
+			</ul>
+			<ul class="navbar-right right_sec">
+			<li><i class="fa fa-suitcase" aria-hidden="true"></i></li>
+			<li>15</li>
+			</ul>
+     		</div>
+			<p>Standard sedan for a drive around the city at your service</p>
+			<h2>Price Not Avaiable</h2>
+			<a href="#">Book Now</a>
+			</div>
+		</div>
+				
+
+        </div>
+      </div>
+  </div>
+</div>
+	<div class="col-sm-12 move_btn">
+            <button id="prevBtn-4" class="btn btn-mdb-color btn-rounded prevBtn-2 float-left" type="button">Previous</button>
+            <button id="nxtBtn-5" class="btn btn-mdb-color btn-rounded nextBtn-2 float-right" type="button">Next</button>
+		</div>
+        </div>
+    </div>   
+    </div>
+
+    <!-- Third Step -->
+<div class="row setup-content-2" id="step-3">
+        <div class="col-sm-12">
+        <div class="main_div">
+		<div class="inner ex_black">
+            <h2>Select Service</h2>
+   
+      	<div class=" form-group col-sm-12 detail_address">
+			<label>
+			<select id="ServiceType">	
+				<option value="" selected="selected">Select Service Type</option>
+				<option value="3">Point-to-Point</option>
+				<option value="2">From Airport</option>
+				<option value="2">To Airport</option>
+				<option value="4">Hourly Service</option>
+			</select>
+ 		</label>
+		</div>
+        
+
+			<div class="col-sm-6">
+			<div class="form-group">
+			<div class="input-group">
+			<input id="PickUpDate" type="date" required="required" class="form-control validate" placeholder="Pick-Up Date" >
+			<div class="input-group-addon"><a href="#"><i class="fa fa-calendar" aria-hidden="true"></i></a></div> 
+			</div>
+			</div>
+			</div>
+       
+               <div class="col-sm-6">
+				<div class="form-group">
+				  <div class="input-group">
+				  <input id="PickUpTime" type="time" required="required" class="form-control validate" placeholder="Pick-Up Time">
+				  <div class="input-group-addon"><a href="#"><i class="fa fa-clock-o" aria-hidden="true"></i></a></div> 
+				  </div>
+				</div>
+				</div>
+       
+<div class="col-md-6 col-sm-6 spin_move">
+<div class="form-group">
+<label>Number Of Passenger</label>
+<input id="demo1" type="text" value="0" class="dollar-spin comma-format">  
+</div>
+</div>
+
+<div class="col-md-6 col-sm-6 spin_move">
+<div class="form-group">
+<label>Luggage Count</label>
+<input id="demo1" type="text" value="0" class="dollar-spin comma-format">  
+</div>
+</div>
+
+
+<div class="col-sm-6 detail_address">
+<div class="form-group">
+<a  class="child_age" href="#">+ Add Child Seat</a>
+<label>
+<select id="international">	
+<option value="1" selected="selected">Toddler Seat (ages 1-3)</option>
+<option value="2">Infant (ages 0-1)</option>
+<option value="3">Toddler Seat (ages 1-3)</option>
+<option value="4">Booster Seat (ages 3-6)</option>
+</select>
+</label>
+</div>
+</div>
+
+<div class="col-sm-6 spin_move">
+<div class="form-group">
+<label class="children_count">Children Count</label>
+<input id="demo1" type="text" value="0" class="dollar-spin comma-format">  
+</div>
+</div>
+<div class="clearfix"></div>
+
+
+
+ <div class="switch_puff">
+  <div class="col-sm-6">
+ <div class="form-group">
+	<label class="label-switch switch-primary">
+	<h5>Handicap Access</h5>
+	<input type="checkbox" class="switch switch-bootstrap status" name="status" id="status" value="1" checked="checked">
+	<span class="lable"></span>
+	</label>
+</div>
+</div>
+<div class="col-md-6 col-sm-6 spin_move">
+<div class="form-group">
+<label>Number Of Hours</label>
+<input id="demo1" type="text" value="0" class="dollar-spin comma-format">  
+</div>
+</div>
+</div>
+
+
+<div class="col-sm-6">
+	<div class="form-group">
+	<div class="input-group">
+	<input id="yourPassword-2" type="password" required="required" class="form-control validate" placeholder="Occasion" >
+	<div class="input-group-addon"><a href="#"><i class="fa fa-cutlery" aria-hidden="true"></i></a></div> 
+	</div>
+	</div>
+</div>
+
+<div class="col-sm-6">
+	<div class="form-group">
+	<div class="input-group round_radio">
+	
+<label class="container1">One Way
+  <input type="radio" checked="checked" name="radio">
+  <span class="checkmark"></span>
+</label>	
+
+<label class="container1">Round Trip
+  <input type="radio" checked="checked" name="radio">
+  <span class="checkmark"></span>
+</label>	
+	
+	</div>
+	</div>
+</div>
+
+
+
+<div class="col-sm-12">
+<div class="form-group">
+<div class="input-group">
+<textarea id="exampleFormControlTextarea1" class="form-control" rows=""  placeholder="Notes"></textarea>
+</div>
+</div>
+</div>
+
+<div class="col-sm-12 move_btn">
+<button id="prevBtn-2" class="btn btn-mdb-color btn-rounded prevBtn-2 float-left" type="button">Previous</button>
+<button id="nxtBtn-3" class="btn btn-mdb-color btn-rounded nextBtn-2 float-right" type="button">Next</button>
+</div>
+</div>
+</div>
+</div>
+</div>  
+  
+<!--FOURTH Step -->
+<div class="row setup-content-2" id="step-4">
+        <div class="col-sm-12">
+        <div class="main_div">
+		<div class="inner ex_black">
+            <h2>In Case Of Airport Service</h2>
+   
+      	<div class=" form-group col-sm-6 detail_address">
+			<label>
+			<select id="international">	
+				<option value="1" selected="selected">Airport Name</option>
+				<option value="3">Chennai International Airport</option>
+				<option value="2">Indira Gandhi International Airport</option>
+				<option value="2">Chhatrapati Shivaji Maharaj International Airport</option>
+				<option value="4">Rajiv Gandhi Hyderabad International Airport</option>
+			</select>
+ 		</label>
+		</div>
+		
+	<div class=" form-group col-sm-6 detail_address">
+			<label>
+			<select id="international">	
+				<option value="1" selected="selected">Airline Name</option>
+				<option value="3">Air India</option>
+				<option value="2">SpiceJet</option>
+				<option value="2">Jet Airways</option>
+				<option value="4">IndiGo</option>
+			</select>
+ 		</label>
+		</div>
+        
+
+			<div class="col-sm-6">
+			<div class="form-group">
+			<div class="input-group">
+			<input id="yourPassword-2" type="password" required="required" class="form-control validate" placeholder="Flight I'D" >
+			<div class="input-group-addon"><a href="#"><i class="fa fa-id-badge" aria-hidden="true"></i></a></div> 
+			</div>
+			</div>
+			</div>
+			
+			<div class="col-sm-6">
+			<div class="form-group">
+			<div class="input-group">
+			<input id="yourPassword-2" type="password" required="required" class="form-control validate" placeholder="Arrival At" >
+			<div class="input-group-addon"><a href="#"><i class="fa fa-clock-o" aria-hidden="true"></i></a></div> 
+			</div>
+			</div>
+			</div>
+       
+       
+
+<div class="col-sm-6 detail_address">
+<div class="form-group">
+<label>
+<select id="international">	
+<option value="1" selected="selected">Flight Type</option>
+<option value="2">International</option>
+<option value="3">Domestic</option>
+</select>
+</label>
+</div>
+</div>
+
+
+<div class="col-sm-6 detail_address">
+<div class="form-group">
+<label>
+<select id="international">	
+<option value="1" selected="selected">Gate/Terminal </option>
+<option value="2">T1</option>
+<option value="3">T2</option>
+<option value="4">T3</option>
+<option value="5">T4</option>
+</select>
+</label>
+</div>
+</div>
+
+<div class="col-sm-12 move_btn">
+<button id="prevBtn-3" class="btn btn-mdb-color btn-rounded prevBtn-2 float-left" type="button">Previous</button>
+<button id="nxtBtn-4" class="btn btn-mdb-color btn-rounded nextBtn-2 float-right" type="button">Next</button>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+<!--End -->
+
+<!-- --->
+<!--fifth Step -->
+<div class="row setup-content-2" id="step-5">
+        <div class="col-sm-12">
+        <div class="main_div">
+		<div class="inner ex_black">
+            <h2>Sign up</h2>
+   
+			<div class="col-sm-6">
+			<div class="form-group">
+			<div class="input-group">
+			<input id="ROFirstName" type="text" required="required" class="form-control validate" placeholder="First Name" >
+			<div class="input-group-addon"><a href="#"><i class="fa fa-user-o" aria-hidden="true"></i></a></div> 
+			</div>
+			</div>
+			</div>
+			
+			<div class="col-sm-6">
+			<div class="form-group">
+			<div class="input-group">
+			<input id="ROLastName" type="text" required="required" class="form-control validate" placeholder="Last Name" >
+			<div class="input-group-addon"><a href="#"><i class="fa fa-user" aria-hidden="true"></i></a></div> 
+			</div>
+			</div>
+			</div>
+			
+		   <div class="col-sm-6">
+			<div class="form-group">
+			<div class="input-group">
+			<input id="ROCompanyName" type="text" required="required" class="form-control validate" placeholder="Company Name" >
+			<div class="input-group-addon"><a href="#"><i class="fa fa-university" aria-hidden="true"></i></a></div> 
+			</div>
+			</div>
+			</div>
+			
+			<div class="col-sm-6">
+			<div class="form-group">
+			<div class="input-group">
+			<input id="ROPhone" type="text" required="required" class="form-control validate" placeholder="Phone Number" >
+			<div class="input-group-addon"><a href="#"><i class="fa fa-phone" aria-hidden="true"></i></a></div> 
+			</div>
+			</div>
+			</div>
+			
+			<div class="col-sm-6">
+			<div class="form-group">
+			<div class="input-group">
+			<input id="ROEmail" type="text" required="required" class="form-control validate" placeholder="Email Address" >
+			<div class="input-group-addon"><a href="#"><i class="fa fa-envelope-o" aria-hidden="true"></i></a></div> 
+			</div>
+			</div>
+			</div>
+			
+			<div class="col-sm-6">
+			<div class="form-group">
+			<div class="input-group">
+			<input id="ROPass" type="password" required="required" class="form-control validate" placeholder="Password" >
+			<div class="input-group-addon"><a href="#"><i class="fa fa-key" aria-hidden="true"></i></div> 
+			</div>
+			</div>
+			</div>
+       
+       
+
+
+
+<div class="col-sm-12 move_btn">
+<button id="prevBtn-3a" class="btn btn-mdb-color btn-rounded prevBtn-2 float-left" type="button">Previous</button>
+<button id="nxtBtn-4a" class="btn btn-mdb-color btn-rounded nextBtn-2 float-right" type="button">Next</button>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+<!--End -->
+
+<!---------------  SIXTH STEP    ---------------->
+<div class="row setup-content-2" id="step-7">
+        <div class="col-sm-12">
+        <div class="main_div">
+		<div class="inner ex_black">
+            <h2>Account User</h2>
+  
+  		<div class="outer_userform">
+		<div class="col-sm-6 left_custom nt_pd">
+		<label>Login To Your Account</label>
+		<div class="col-sm-12">
+			<div class="form-group">
+			<div class="input-group">
+			<input id="EmailUser" type="text" required="required" class="form-control validate" placeholder="Email or Username">
+			<div class="input-group-addon"><a href="#"><i class="fa fa-envelope-o" aria-hidden="true"></i></a></div> 
+			</div>
+			</div>
+			</div>
+			
+			<div class="col-sm-12">
+			<div class="form-group">
+			<div class="input-group">
+			<input id="yourUsername-2" type="password" required="required" class="form-control validate" placeholder="Password">
+			<div class="input-group-addon"><a href="#"><i class="fa fa-key" aria-hidden="true"></i></a></div> 
+			</div>
+			</div>
+			</div>	
+			
+			<div class="col-sm-12"><div class="login_btnn"><a href="#">Login</a></div></div>
+			
+		<div class="col-sm-12">
+		<div class="register_now">
+		<p>Don't Have Account..?</p>
+		<a href="#">Register now</a>
+		</div>	
+        </div>	
+		
+		
+         </div>
+		 
+		 
+		<div class="col-sm-6 right_custom nt_pd">
+		<label>Continue As Guest</label>
+		<div class="col-sm-12">
+			<div class="form-group">
+			<div class="input-group">
+			<input id="FirstName" type="text" required="required" class="form-control validate" placeholder="First Name" >
+			<div class="input-group-addon"><a href="#"><i class="fa fa-user-o" aria-hidden="true"></i></a></div> 
+			</div>
+			</div>
+			</div>
+			
+			<div class="col-sm-12">
+				<div class="form-group">
+				  <div class="input-group">
+				  <input id="LastName" type="text" required="required" class="form-control validate" placeholder="Last Name">
+				  <div class="input-group-addon"><a href="#"><i class="fa fa-user" aria-hidden="true"></i></a></div> 
+				  </div>
+				</div>
+			</div>	
+			
+		<div class="col-sm-12">
+				<div class="form-group">
+				  <div class="input-group">
+				  <input id="Phone" type="text" required="required" class="form-control validate" placeholder="Phone Number">
+				  <div class="input-group-addon"><a href="#"><i class="fa fa-phone" aria-hidden="true"></i></a></div> 
+				  </div>
+				</div>
+		</div>	
+			
+		<div class="col-sm-12">
+				<div class="form-group">
+				  <div class="input-group">
+				  <input id="EmailAdd" type="text" required="required" class="form-control validate" placeholder="Email Address">
+				  <div class="input-group-addon"><a href="#"><i class="fa fa-envelope-o" aria-hidden="true"></i></a></div> 
+				  </div>
+				</div>
+		</div>
+
+		
+		<div class="col-sm-12"><div class="login_btnn"><a href="#">Continue</a></div></div>
+		
+         </div>
+
+		<div class="col-sm-12 move_btn">
+			<button id="prevBtn-5" class="btn btn-mdb-color btn-rounded prevBtn-2 float-left" type="button">Previous</button>
+			<button id="nxtBtn-6" class="btn btn-mdb-color btn-rounded nextBtn-2 float-right" type="button">Next</button>
+		</div>
+		
+        </div>
+		 </div>
+		</div>
+        </div>
+     </div>
+	 
+<!-- END --->	 
+
+	 
+	<!-- SEVENTH Srep --> 
+<div class="row setup-content-2" id="step-8">
+        <div class="col-sm-12">
+        <div class="main_div">
+		<div class="inner ex_black">
+            <h2>Payment</h2>
+   
+   <div class="col-sm-12 card_detail">
+	<div class="form-group">
+	<div class="input-group round_radio">
+	
+<label class="container1">American Express
+  <input type="radio" checked="checked" name="radio">
+  <span class="checkmark"></span>
+</label>	
+
+<label class="container1">Discover
+  <input type="radio" checked="checked" name="radio">
+  <span class="checkmark"></span>
+</label>
+
+<label class="container1">Mastercard
+  <input type="radio" checked="checked" name="radio">
+  <span class="checkmark"></span>
+</label>	
+
+<label class="container1">Visa
+  <input type="radio" checked="checked" name="radio">
+  <span class="checkmark"></span>
+</label>		
+	
+	</div>
+	</div>
+</div>
+
+	<div class="col-sm-6">
+	<div class="form-group">
+	<div class="input-group">
+	<input id="NameOnCard" type="text" required="required" class="form-control validate" placeholder="Name On Card">
+	<div class="input-group-addon"><a href="#"><i class="fa fa-user" aria-hidden="true"></i></a></div> 
+	</div>
+	</div>
+	</div>
+
+	<div class="col-sm-6">
+	<div class="form-group">
+	<div class="input-group">
+	<input id="CardNumber" type="text" required="required" class="form-control validate" placeholder="Card Number xxx-xxx">
+	<div class="input-group-addon"><a href="#"><i class="fa fa-credit-card" aria-hidden="true"></i></a></div> 
+	</div>
+	</div>
+	</div>
+
+	<div class="col-sm-6">
+	<div class="form-group">
+	<div class="input-group stplast">
+	<input id="CardExpiration" type="password" required="required" class="form-control validate" placeholder="Expiration" >
+	<div class="input-group-addon stplasticn"><a href="#"><i class="fa fa-id-card" aria-hidden="true"></i></a></div> 
+	</div>
+	</div>
+	</div>
+
+	<div class="col-sm-6">
+	<div class="form-group">
+	  <div class="input-group stplast">
+	  <input id="CardCVV" type="password" required="required" class="form-control validate" placeholder="CVV">
+	  <div class="input-group-addon stplasticn"><a href="#"><i class="fa fa-credit-card-alt" aria-hidden="true"></i></a></div> 
+	  </div>
+	</div>
+	</div>
+
+	<div class="col-sm-12 billing_addrs">
+	<h4>Billing Address</h4>
+	</div>
+
+	<div class="col-sm-6">
+	<div class="form-group">
+	<div class="input-group">
+	<input class="form-control" placeholder="Address">
+	<div class="input-group-addon"><a href="#"><i class="fa fa-address-card" aria-hidden="true"></i></a></div> 
+	</div>
+	</div>
+	</div>
+
+	<div class="col-sm-6">
+	<div class="form-group">
+	<div class="input-group">
+	<input class="form-control" placeholder="City">
+	<div class="input-group-addon"><a href="#"><i class="fa fa-home" aria-hidden="true"></i></a></div> 
+	</div>
+	</div>
+	</div>
+
+	<div class="col-sm-6">
+	<div class="form-group">
+	<div class="custom-select">
+	<select>
+	<option value="0">State</option>
+	<option value="1">chd</option>
+	<option value="2">Del</option>
+	<option value="3">kalka</option>
+	<option value="4">har</option>
+	 <option value="4">raj</option>
+
+	</select>
+	</div>
+	</div>
+	</div>
+
+	<div class="col-sm-6">
+	<div class="form-group">
+	<div class="input-group">
+	<input class="form-control" placeholder="Pincode">
+	<div class="input-group-addon"><a href="#"><i class="fa fa-user-secret" aria-hidden="true"></i></a></div> 
+	</div>
+	</div>
+	</div>
+
+	<div class="col-sm-12 move_btn">
+	<a class="skip_btn" href="#">Skip</a>
+	<button id="prevBtn-6" class="btn btn-mdb-color btn-rounded prevBtn-2 float-left" type="button">Previous</button>
+	<button id="nxtBtn-7" class="btn btn-mdb-color btn-rounded nextBtn-2 float-right submit_green" type="submit">Submit</button>
+	</div>
+
+	</div>
+	</div>
+	</div>
+	</div>  
+
+<!-- ---->
+<div class="row setup-content-2" id="step-9">
+        <div class="col-sm-12">
+        <div class="main_div">
+		<div class="inner ex_black">
+            <h2>Reservation overview</h2>
+  
+  		<div class="outer_userform">
+		<div class="col-sm-6 left_custom nt_pd">
+       <div class="col-sm-12">
+		<ul>
+		<li><span><i class="fa fa-search" aria-hidden="true"></i> Pick up</span><br>MDC-5 Anupam Sweets</li>
+		<li><span><i class="fa fa-map-marker" aria-hidden="true"></i> Drop off</span><br>Tech Mahindra </li>
+		<li><span><i class="fa fa-calendar" aria-hidden="true"></i> Date</span><br>12-Oct-2018 </li>
+		<li><span><i class="fa fa-clock-o" aria-hidden="true"></i> Time</span><br>2:00 Pm</li>
+		<li><span><i class="fa fa-car" aria-hidden="true"></i> Vechile</span><br>Mercedes Benz Black</li>
+		</ul>
+		</div>
+
+       </div>
+		 
+		 
+		<div class="col-sm-6 right_custom nt_pd">
+		<div class="col-sm-12">
+       <ul>
+		<li><strong><i class="fa fa-user" aria-hidden="true"></i></strong> Number Of Passenger <strong>(5)</strong></li>
+		<li><strong><i class="fa fa-briefcase" aria-hidden="true"></i></strong> Luggage Count <strong>(2)</strong></li>
+		</ul>
+		
+		<div class="notes">
+		<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+		Lorem Ipsum has been the industry's standard dummy text ever since the 1500s</p>
+		</div>
+		
+		<div class="payment">
+		<h5>Visa</h5><span>xxxx-xxxx-1234</span>
+		</div>
+	   <div class="add_card"><a href="#">Add Another Card</a></div>
+	   
+	   </div>
+
+       </div>
+	   
+	   	   
+	  <div class="col-sm-12 quote_btn">
+	  <div class="main_div">
+          <button type="button" class="btn btn-warning">Confirm Booking</button>
+		  <button type="button" class="btn btn-warning">Request a Quote</button>
+		</div>
+    </div>
+
+		
+        </div>
+		 </div>
+		</div>
+        </div>
+     </div>	 
+
+<!-- --->	 
+    
+   </div>
+</form>
+
+	</div>
+	</div>
+
+
+
+    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+	<!-- Include all compiled plugins (below), or include individual files as needed -->
+	<script src="js/bootstrap.min.js"></script>
+	<script src="js/arrow-dropdown.js"></script>
+	<script src="js/step-slide.js"></script>
+	<script src="js/owl.carousel.js"></script>
+	<script src="js/touchspin.js"></script>
+		
+	
+	<script> 
+            $(document).ready(function() {
+              $('.owl-carousel').owlCarousel({
+                loop: true,
+                margin: 10,
+                responsiveClass: true,
+                responsive: {
+                  0: {
+                    items: 1,
+                    nav: true
+                  },
+				360: {
+                    items: 2,
+                    nav: false
+                  },
+				  480: {
+                    items: 2,
+                    nav: false
+                  },
+                  600: {
+                    items: 3,
+                    nav: false
+                  },
+				992: {
+                    items: 4,
+                    nav: false
+                  },
+                  1200: {
+                    items: 5,
+                    nav: true,
+                    loop: false,
+                    margin: 20
+                  }
+                }
+              })
+            })
+	</script>
+	
+		
+
+</body>
+</html>

@@ -1,0 +1,1189 @@
+@import url('https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800|Roboto:100,300,400,500,700,900');
+
+body{font-family: 'Open Sans', sans-serif;/*font-family: 'Roboto', sans-serif;*/}
+img{max-width:100%;}
+
+.steps-form-2 {
+    display: table;
+    width: 100%;
+    position: relative; 
+	 margin-bottom: 50px;
+	 }
+.steps-form-2 .steps-row-2 {
+    display: table-row; }
+.steps-form-2 .steps-row-2::before {
+  background-color: #7283a7;
+  bottom: 0;
+  content: " ";
+  height: 40px;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+.steps-form-2 .steps-row-2 .steps-step-2 {
+    display: table-cell;
+    text-align: center;
+    position: relative; }
+.steps-form-2 .steps-row-2 .steps-step-2 p {
+    margin-top: 0.5rem; }
+.steps-form-2 .steps-row-2 .steps-step-2 button[disabled] {
+    opacity: 1 !important;
+    filter: alpha(opacity=100) !important; }
+.steps-form-2 .steps-row-2 .steps-step-2 .btn-circle-2 {
+  /*background-color: white;
+  border-radius: 50%;*/
+  border: none !important;
+  color: #59698d;
+  height: 40px;
+  margin-top: 0;
+  padding: 8px 8px 15px;
+  width: 40px;
+}
+.steps-form-2 .steps-row-2 .steps-step-2 .btn-circle-2:hover {
+    border: 2px solid #4285F4;
+    color: #4285F4 !important;
+    background-color: white !important; }
+.steps-form-2 .steps-row-2 .steps-step-2 .btn-circle-2 .fa {
+    font-size: 1.7rem; }
+	
+	
+@import url('https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800|Roboto:100,300,400,500,700,900');
+
+body{font-family: 'Open Sans', sans-serif;/*font-family: 'Roboto', sans-serif;*/}
+
+.ride_trail {
+  float: left;
+  margin: 0;
+  padding: 50px 0;
+  width: 100%;
+}
+.ride_trail .inner {
+  background: #efefef;
+  border: 2px solid #ccc;
+  box-shadow: 0 6px 14px -3px;
+  float: left;
+  margin: 0;
+  padding: 70px 15px 30px;
+  position: relative;
+  width: 100%;
+}
+.ride_trail .inner h3 {
+  float: left;
+  font-size: 22px;
+  margin: 0 0 35px;
+  padding: 0 0 20px;
+  position: relative;
+  text-align: center;
+  width: 100%;
+}
+.ride_trail .inner h3::before {
+  background: #000 none repeat scroll 0 0;
+  bottom: 0;
+  content: "";
+  height: 2px;
+  left: 45%;
+  position: absolute;
+  right: 45%;
+}
+
+
+.ride_trail .inner .form-group .input-group input {
+  background: #fff;
+  border-radius: 0;
+  font-size: 13px;
+  height: 40px;
+}
+.ride_trail .input-group {
+  width: 100%;
+}
+.ride_trail .inner .form-group .input-group .input-group-addon {
+  background: #fff;
+  border-radius: 0;
+  width: 40px;
+}
+.ride_trail .inner .move_btn {
+  margin-top: 15px;
+  text-align: center;
+}
+.btn.btn-mdb-color.btn-rounded.nextBtn-2.float-right {
+  border: medium none;
+  display: inline-block;
+  font-family: roboto;
+  font-size: 18px;
+  letter-spacing: 2px;
+  padding: 7px 50px;
+}
+.btn.btn-mdb-color.btn-rounded.prevBtn-2.float-left{
+  border: medium none;
+  display: inline-block;
+  font-family: roboto;
+  font-size: 18px;
+  letter-spacing: 2px;
+  padding: 7px 50px;
+}
+.btn.btn-mdb-color {
+  background: #cddc39 none repeat scroll 0 0;
+  width: 170px;
+}
+.btn.btn-mdb-color:hover{ background: #bdcc29;}
+.ride_trail .inner .move_btn .btn.btn-default:hover {
+  background: #bdcc29;
+
+}
+
+
+/**/
+.custom-select {
+  position: relative;
+  font-family: Arial;
+}
+.custom-select select {
+  display: none; /*hide original SELECT element:*/
+}
+.select-selected {
+  background-color: #fff;
+}
+/*style the arrow inside the select element:*/
+.select-selected:after {
+  position: absolute;
+  content: "";
+  top: 17px;
+  right: 10px;
+  width: 0;
+  height: 0;
+  border: 6px solid transparent;
+  border-color: #999999 transparent transparent transparent;
+}
+/*point the arrow upwards when the select box is open (active):*/
+.select-selected.select-arrow-active:after {
+  border-color: transparent transparent #999999 transparent;
+  top: 7px;
+}
+/*style the items (options), including the selected item:*/
+.select-items div, .select-selected {
+  border: 1px solid #ccc;
+  color: #999999;
+  cursor: pointer;
+  height: 40px;
+  padding: 8px 16px;
+  background: #fff;
+}
+/*style items (options):*/
+.select-items {
+  position: absolute;
+  background-color: #e2e2e2;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 99;
+}
+/*hide the items when the select box is closed:*/
+.select-hide {
+  display: none;
+}
+.select-items div:hover, .same-as-selected {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+/**/
+.steps-row-2.setup-panel-2.d-flex.justify-content-between {
+  /*display: block; */
+}
+
+/*--------- 12 SEP 2018  ------------*/	
+	.realtives{
+		position:relative;
+	}
+    #owl-demo .item{
+        margin: 3px;
+        color: #FFF;
+        -webkit-border-radius: 3px;
+        -moz-border-radius: 3px;
+        border-radius: 3px;
+        text-align: center;
+    }
+	#owl-demo .item img{
+		width:100%;
+		height:100px;
+	}
+    .customNavigation{
+      text-align: right;  
+      visibility: hidden;
+    }
+    .customNavigation a{
+      -webkit-user-select: none;
+      -khtml-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+      -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    }
+	
+/*.owl-nav {
+  visibility: hidden;
+}*/
+
+/**/
+.ride_trail #demo .inner {
+  background: #fff;
+  padding: 15px 10px;
+}
+.ride_trail #demo .item .inner h3 {
+  color: #333;
+  font-size: 18px;
+  font-weight: 700;
+  height: 50px;
+  letter-spacing: 1px;
+  margin: 20px 0;
+  padding: 0 0 10px;
+}
+.ride_trail #demo .item .inner p {
+  color: #000;
+  float: left;
+  font-size: 13px;
+  margin: 0;
+  width: 100%;
+}
+.ride_trail #demo .item .inner h2 {
+  color: #000;
+  float: left;
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0;
+  padding: 15px 0;
+  width: 100%;
+}
+.ride_trail #demo .item .inner a {
+  background: #cddc39;
+  border-radius: 4px;
+  color: #000;
+  display: inline-block;
+  padding: 5px 25px;
+  text-decoration: none;
+}
+.ride_trail #demo .item .inner a:hover{ background: #bdcc29;}
+.ride_trail .customlide {
+  background: #fff ;
+  border: none;
+  padding: 0;
+   box-shadow: none;
+}
+.ride_trail .inner .vechile_custom {
+  margin: 0;
+}
+.ride_trail #demo .inner ul {
+  border: 1px solid #000;
+  color: #000;
+  display: inline-block;
+  list-style: outside none none;
+  margin: 0;
+  padding: 0; float:right;
+}
+.ride_trail #demo .inner .left_sec {
+  float: left;
+}
+.ride_trail #demo .inner ul li {
+  display: inline-block;
+  padding: 3px 6px;
+}
+.ride_trail #demo .inner ul li:last-child {
+  border-left: 1px solid #000;
+}
+.ride_trail #demo .inner .custom_outer_lugage {
+  float: left;
+  margin: 0 0 15px;
+  padding: 0;
+  width: 100%;
+}
+.ride_trail .item .inner .color_option {
+  border: medium none;
+  float: left;
+  padding: 0 0 15px;
+  width: 100%;
+}
+.ride_trail .color_option p {
+  float: left !important;
+  font-size: 14px !important;
+  margin: 0 !important;
+  width: auto !important;
+}
+.ride_trail .color_option ul {
+  border: none !important;
+  float: right;
+  text-align: right;
+  width: 80%;
+}
+.ride_trail .color_option ul li {
+  border: medium none;
+  float: right;
+  padding: 0 2px !important;
+  width: 22%;
+}
+.ride_trail .color_option ul li img {
+  height: 20px !important; cursor: pointer;
+}	
+.ride_trail .color_option ul li:last-child {
+  border: none !important;
+}
+.ride_trail .map_sec ul {
+  list-style: outside none none;
+  margin: 0;
+  padding: 0;
+}
+.ride_trail .map_sec ul li {
+  float: left;
+  margin-bottom: 12px;
+  width: 100%;
+}
+.ride_trail .map_sec ul li img {
+  border: 2px solid #ccc;
+}
+/*-----------       13 SEP 2018        ------------*/
+
+.detail_address select {
+    padding:4px;
+    margin: 0;
+    background: #fff;
+    color:#888;
+    border:none;
+    outline:none;
+    display: inline-block;
+    -webkit-appearance:none;
+    -moz-appearance:none;
+    appearance:none;
+    cursor:pointer;
+    width: 150px;
+    -webkit-border-radius: 0px;
+    -moz-border-radius: 0px;
+    border-radius: 0px;
+}
+
+/* Targetting Webkit browsers only. FF will show the dropdown arrow with so much padding. */
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+    .detail_address select {padding-right:18px}
+}
+
+.detail_address label {
+  border: 1px solid #ccc;
+  position: relative;
+  width: 100%;
+}
+.detail_address label::after {
+  color: #23527c;
+  content: "";
+  font-family: "FontAwesome";
+  font-size: 18px;
+  padding: 0 0 2px;
+  pointer-events: none;
+  position: absolute;
+  right: 10px;
+  top: 8px;
+  font-weight: 400;
+}
+.detail_address label:before {
+    content:'';
+    right:4px; top:0px;
+    width:23px;
+	height:18px;
+    position:absolute;
+    pointer-events:none;
+    display:block;
+}
+.detail_address label select {
+  background: #fff none repeat scroll 0 0;
+  border-radius: 0;
+  font-size: 13px;
+  height: 40px;
+  width: 100%;
+  font-family: open sans;
+  font-weight: 400;
+  padding: 0 10px;
+}
+.detail_address label select option {
+  border-top: 1px solid #ccc;
+  font-size: 13px;
+  padding: 10px;
+}
+.ride_trail .main_div {
+  margin: 0 auto;
+  max-width: 50%;
+}
+.ride_trail .ex_black h2 {
+  background: #333 none repeat scroll 0 0;
+  color: #fff;
+  font-size: 22px;
+  left: 0;
+  margin: 0;
+  padding: 10px 0;
+  position: absolute;
+  text-align: center;
+  text-transform: uppercase;
+  top: 0;
+  width: 100%;
+}
+.btn.btn-success.btn-rounded.float-right {
+  border: medium none;
+  display: inline-block;
+  font-family: roboto;
+  font-size: 18px;
+  letter-spacing: 2px;
+  padding: 7px 50px;
+}
+.ride_trail .loginr_btn {
+  float: left;
+  margin: 0 0 50px;
+  padding: 0px 0;
+  width: 100%;
+}
+.ride_trail .loginr_btn .btn.btn-mdb-color {
+  color: #000;
+  margin: 0;
+}
+.color_option > span {
+  color: #333;
+  float: right;
+}
+
+/*--------- TOUCHSPIN --------*/
+
+.bootstrap-touchspin .input-group-btn-vertical{
+	position:relative;white-space:nowrap;width:1%;vertical-align:middle;display:table-cell}
+.bootstrap-touchspin .input-group-btn-vertical>.btn{
+	display:block;float:none;width:100%;max-width:100%;padding:8px 10px;margin-left:-1px;position:relative}
+.bootstrap-touchspin .input-group-btn-vertical .bootstrap-touchspin-up{
+	border-radius:0;border-top-right-radius:4px}
+.bootstrap-touchspin .input-group-btn-vertical .bootstrap-touchspin-down{
+		margin-top:-2px;border-radius:0;border-bottom-right-radius:4px}
+.bootstrap-touchspin .input-group-btn-vertical i{position:absolute;top:3px;left:5px;font-size:9px;font-weight:400}
+
+.spin_move .bootstrap-touchspin .input-group-btn button {
+  height: 40px;
+  border-radius: 0;
+}
+.spin_move .input-group-addon.bootstrap-touchspin-prefix {
+  display: none;
+}
+.spin_move label {
+  color: #595959;
+  font-family: roboto;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+.detail_address .child_age {
+  float: left;
+  padding: 0 0 5px;
+  width: 100%;
+  color: #595959;
+  font-family: roboto;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.detail_address label{
+	margin-bottom:0px;
+	
+}
+.spin_move .children_count {
+  visibility: hidden;
+}
+
+/*----- TOGGLE BTN ------*/
+
+.switch{
+  opacity: 0;
+  position: absolute;
+  z-index: 1;
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+.switch + .lable{
+  position: relative;
+  display: inline-block;
+  margin: 0;
+  line-height: 20px;
+  min-height: 18px;
+  min-width: 18px;
+  font-weight: normal;
+  cursor: pointer;
+}
+.switch + .lable::before{
+  cursor: pointer;
+  font-family: fontAwesome;
+  font-weight: normal;
+  font-size: 12px;
+  color: #32a3ce;
+  content: "\a0";
+  background-color: #FAFAFA;
+  border: 1px solid #c8c8c8;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  border-radius: 0;
+  display: inline-block;
+  text-align: center;
+  height: 16px;
+  line-height: 14px;
+  min-width: 16px;
+  margin-right: 1px;
+  position: relative;
+  top: -1px;
+}
+.switch:checked + .lable::before {
+  display: inline-block;
+  content: '\f00c';
+  background-color: #F5F8FC;
+  border-color: #adb8c0;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05), inset 0px -15px 10px -12px rgba(0, 0, 0, 0.05), inset 15px 10px -12px rgba(255, 255, 255, 0.1);
+}
+/* CSS3 on/off switches */
+.switch + .lable {
+  margin: 0 4px;
+  min-height: 24px;
+}
+.switch + .lable::before {
+  font-weight: normal;
+  font-size: 11px;
+  line-height: 17px;
+  height: 20px;
+  overflow: hidden;
+  border-radius: 12px;
+  background-color: #F5F5F5;
+  -webkit-box-shadow: inset 0 1px 1px 0 rgba(0, 0, 0, 0.15);
+  box-shadow: inset 0 1px 1px 0 rgba(0, 0, 0, 0.15);
+  border: 1px solid #CCC;
+  text-align: left;
+  float: left;
+  padding: 0;
+  width: 52px;
+  text-indent: -21px;
+  margin-right: 0;
+  -webkit-transition: text-indent .3s ease;
+  -o-transition: text-indent .3s ease;
+  transition: text-indent .3s ease;
+  top: auto;
+}
+.switch.switch-bootstrap + .lable::before {
+  font-family: FontAwesome;
+  content: "\f00d";
+  box-shadow: none;
+  border-width: 0;
+  font-size: 16px;
+  background-color: #a9a9a9;
+  color: #F2F2F2;
+  width: 52px;
+  height: 22px;
+  line-height: 21px;
+  text-indent: 32px;
+  -webkit-transition: background 0.1s ease;
+  -o-transition: background 0.1s ease;
+  transition: background 0.1s ease;
+}
+.switch.switch-bootstrap + .lable::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 3px;
+  border-radius: 12px;
+  box-shadow: 0 -1px 0 rgba(0, 0, 0, 0.25);
+  width: 18px;
+  height: 18px;
+  text-align: center;
+  background-color: #F2F2F2;
+  border: 4px solid #F2F2F2;
+  -webkit-transition: left 0.2s ease;
+  -o-transition: left 0.2s ease;
+  transition: left 0.2s ease;
+}
+.switch.switch-bootstrap:checked + .lable::before {
+  content: "\f00c";
+  text-indent: 6px;
+  color: #FFF;
+  border-color: #b7d3e5;
+  
+}
+.switch-primary >.switch.switch-bootstrap:checked + .lable::before {
+    background-color: #337ab7;
+}
+.switch-success >.switch.switch-bootstrap:checked + .lable::before {
+    background-color: #5cb85c;
+}
+.switch-danger >.switch.switch-bootstrap:checked + .lable::before {
+    background-color: #d9534f;
+}
+.switch-info >.switch.switch-bootstrap:checked + .lable::before {
+    background-color: #5bc0de;
+}
+.switch-warning >.switch.switch-bootstrap:checked + .lable::before {
+    background-color: #f0ad4e;
+}
+.switch.switch-bootstrap:checked + .lable::after {
+  left: 32px;
+  background-color: #FFF;
+  border: 4px solid #FFF;
+  text-shadow: 0 -1px 0 rgba(0, 200, 0, 0.25);
+}
+/* square */
+.switch-square{
+  opacity: 0;
+  position: absolute;
+  z-index: 1;
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+.switch-square + .lable{
+  position: relative;
+  display: inline-block;
+  margin: 0;
+  line-height: 20px;
+  min-height: 18px;
+  min-width: 18px;
+  font-weight: normal;
+  cursor: pointer;
+}
+.switch-square + .lable::before{
+  cursor: pointer;
+  font-family: fontAwesome;
+  font-weight: normal;
+  font-size: 12px;
+  color: #32a3ce;
+  content: "\a0";
+  background-color: #FAFAFA;
+  border: 1px solid #c8c8c8;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  border-radius: 0;
+  display: inline-block;
+  text-align: center;
+  height: 16px;
+  line-height: 14px;
+  min-width: 16px;
+  margin-right: 1px;
+  position: relative;
+  top: -1px;
+}
+.switch-square:checked + .lable::before {
+  display: inline-block;
+  content: '\f00c';
+  background-color: #F5F8FC;
+  border-color: #adb8c0;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05), inset 0px -15px 10px -12px rgba(0, 0, 0, 0.05), inset 15px 10px -12px rgba(255, 255, 255, 0.1);
+}
+/* CSS3 on/off switches */
+.switch-square + .lable {
+  margin: 0 4px;
+  min-height: 24px;
+}
+.switch-square + .lable::before {
+  font-weight: normal;
+  font-size: 11px;
+  line-height: 17px;
+  height: 20px;
+  overflow: hidden;
+  border-radius: 2px;
+  background-color: #F5F5F5;
+  -webkit-box-shadow: inset 0 1px 1px 0 rgba(0, 0, 0, 0.15);
+  box-shadow: inset 0 1px 1px 0 rgba(0, 0, 0, 0.15);
+  border: 1px solid #CCC;
+  text-align: left;
+  float: left;
+  padding: 0;
+  width: 52px;
+  text-indent: -21px;
+  margin-right: 0;
+  -webkit-transition: text-indent .3s ease;
+  -o-transition: text-indent .3s ease;
+  transition: text-indent .3s ease;
+  top: auto;
+}
+.switch-square.switch-bootstrap + .lable::before {
+  font-family: FontAwesome;
+  content: "\f00d";
+  box-shadow: none;
+  border-width: 0;
+  font-size: 16px;
+  background-color: #a9a9a9;
+  color: #F2F2F2;
+  width: 52px;
+  height: 22px;
+  line-height: 21px;
+  text-indent: 32px;
+  -webkit-transition: background 0.1s ease;
+  -o-transition: background 0.1s ease;
+  transition: background 0.1s ease;
+}
+.switch-square.switch-bootstrap + .lable::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 3px;
+  border-radius: 12px;
+  box-shadow: 0 -1px 0 rgba(0, 0, 0, 0.25);
+  width: 18px;
+  height: 18px;
+  text-align: center;
+  background-color: #F2F2F2;
+  border: 4px solid #F2F2F2;
+  -webkit-transition: left 0.2s ease;
+  -o-transition: left 0.2s ease;
+  transition: left 0.2s ease;
+}
+.switch-square.switch-bootstrap:checked + .lable::before {
+  content: "\f00c";
+  text-indent: 6px;
+  color: #FFF;
+  border-color: #b7d3e5;
+  
+}
+.switch-primary >.switch-square.switch-bootstrap:checked + .lable::before {
+    background-color: #337ab7;
+}
+.switch-success >.switch-square.switch-bootstrap:checked + .lable::before {
+    background-color: #5cb85c;
+}
+.switch-danger >.switch-square.switch-bootstrap:checked + .lable::before {
+    background-color: #d9534f;
+}
+.switch-info >.switch-square.switch-bootstrap:checked + .lable::before {
+    background-color: #5bc0de;
+}
+.switch-warning >.switch-square.switch-bootstrap:checked + .lable::before {
+    background-color: #f0ad4e;
+}
+.switch-square.switch-bootstrap:checked + .lable::after {
+  left: 32px;
+  background-color: #FFF;
+  border: 4px solid #FFF;
+  text-shadow: 0 -1px 0 rgba(0, 200, 0, 0.25);
+}
+.switch-square.switch-bootstrap + .lable::after {
+	border-radius: 2px;
+} 
+.switch_puff {
+  float: left;
+  padding-top: 5px;
+  width: 100%;
+}
+.switch_puff .switch-primary h5 {
+  float: left;
+  font-size: 16px;
+  margin: 0 20px 0 0;
+  padding: 1px 0;
+}
+.switch_puff .label-switch.switch-primary {
+  margin-top: 30px;
+  text-align: right;
+  width: 100%;
+}
+
+
+/*------- Custom Radio Button  ---------*/
+
+.container1 {
+margin-right: 10px;
+  cursor: pointer;
+  display: inline-block;
+  font-family: roboto;
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 12px;
+  padding-left: 35px;
+  position: relative;
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+}
+
+/* Hide the browser's default radio button */
+.container1 input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+}
+
+/* Create a custom radio button */
+.checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 25px;
+    width: 25px;
+    background-color: #ccc;
+    border-radius: 50%;
+}
+
+/* On mouse-over, add a grey background color */
+.container1:hover input ~ .checkmark {
+    background-color: #ccc;
+}
+
+/* When the radio button is checked, add a blue background */
+.container1 input:checked ~ .checkmark {
+    background-color: #2196F3;
+}
+
+/* Create the indicator (the dot/circle - hidden when not checked) */
+.checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+
+/* Show the indicator (dot/circle) when checked */
+.container1 input:checked ~ .checkmark:after {
+    display: block;
+}
+
+/* Style the indicator (dot/circle) */
+.container1 .checkmark:after {
+ 	top: 9px;
+	left: 9px;
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: #fff;
+}
+.round_radio {
+  padding-top: 5px;
+}
+.billing_addrs h4 {
+  float: left;
+  margin: 0 0 10px;
+  padding: 0 0 25px;
+  position: relative;
+  text-align: center;
+  width: 100%;
+}
+.billing_addrs h4::before {
+  background: #000;
+  bottom: 10px;
+  content: "";
+  height: 2px;
+  left: 45%;
+  position: absolute;
+  right: 45%;
+}
+.billing_addrs a {
+  color: #333;
+  font-family: roboto;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  margin: 0;
+  text-decoration: underline;float: right;
+}
+.loginr_btn .btn.btn-mdb-color.navbar-right {
+  float: right;
+}
+
+.ride_trail .inner .move_btn .skip_btn {
+  background: #5cb85c none repeat scroll 0 0;
+  border-radius: 5px;
+  color: #fff;
+  display: inline-block;
+  font-size: 16px;
+  margin: 0;
+  padding: 8px 20px;
+  position: relative;
+  text-decoration: none;
+  top: 2px;
+}
+
+/*--------   17 SEP 18  -------*/
+.outer_userform {
+  float: left;
+  width: 100%;
+}
+.outer_userform .nt_pd {
+  padding: 0;
+}
+.outer_userform .right_custom.nt_pd {
+  border-left: 1px solid #dadada;
+}
+.outer_userform .nt_pd label {
+  float: left;
+  margin-bottom: 20px;
+  text-align: center;
+  width: 100%;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: roboto;
+}
+.outer_userform .nt_pd .login_btnn {
+  text-align: center;
+}
+.outer_userform .nt_pd .login_btnn a {
+  background: #cddc39;
+  border-radius: 5px;
+  color: #000;
+  display: inline-block;
+  font-family: roboto;
+  font-size: 14px;
+  padding: 7px 35px;
+  text-decoration: none;
+}
+.outer_userform .nt_pd .login_btnn a:hover {
+  background: #bdcc29 ;
+
+}
+.outer_userform .left_custom .register_now {
+  margin: 20px 0 0;
+  text-align: center;
+}
+
+/*--- OWL CSS ---*/
+.owl-nav {
+    margin: 15px auto 0;
+    width: 35px;
+    position: absolute;
+    top: -45px;
+    right: 0px;
+}
+.owl-nav .owl-prev {
+    float: left;
+    margin-right: 10px;
+}
+.owl-nav .owl-prev i, .owl-nav .owl-next i {
+    font-size: 25px;
+}
+
+/*-------------------    RESPONSIVE    ------------------------*/
+
+
+@media (min-width:320px) and (max-width:479px) {
+.ride_trail {
+  padding: 20px 0;
+}	
+.ride_trail .main_div {
+  max-width: 98%;
+}
+.btn.btn-mdb-color {
+  font-size: 12px;
+  width: 140px;
+}	
+.ride_trail .ex_black h2 {
+  font-size: 14px;
+}
+.ride_trail .inner {
+  padding: 60px 0 30px;
+}
+.ride_trail .inner .form-group .input-group input {
+  font-size: 11px;
+}
+.btn.btn-mdb-color.btn-rounded.nextBtn-2.float-right {
+  font-size: 14px;
+  width: 100%;
+}
+.btn.btn-mdb-color.btn-rounded.prevBtn-2.float-left {
+  font-size: 14px;
+  margin-bottom: 5px;
+  padding: 7px 30px;
+}
+.billing_addrs h4 {
+  font-size: 15px;
+}	
+.billing_addrs a {
+   font-size: 12px;
+}
+#owl-demo .item img {
+  height: auto;
+  width: auto;
+}
+/**/
+.spin_move .children_count {
+  display: none;
+}
+.switch_puff .label-switch.switch-primary {
+  margin-top: 20px;
+}
+/**/
+.ride_trail .inner .move_btn .skip_btn {
+  font-size: 16px;
+  margin: 0 0 7px;
+  width: 100%;
+}
+.btn.btn-mdb-color.btn-rounded.prevBtn-2.float-left {
+  width: 100%;
+}	
+.btn.btn-success.btn-rounded.float-right {
+  width: 100%;
+}
+}
+
+
+@media (min-width:360px) and (max-width:479px) {
+/*360*/
+.ride_trail #demo .item .inner p {
+  font-size: 11px;
+}
+.ride_trail #demo .item .inner h2 {
+  font-size: 12px;
+}
+.ride_trail #demo .item .inner h3 {
+  font-size: 12px;
+  height: 43px;
+}
+}
+
+@media (min-width:480px) and (max-width:639px) {
+.ride_trail {
+  padding: 20px 0;
+}	
+.ride_trail .main_div {
+  max-width: 97%;
+}
+.btn.btn-mdb-color {
+  font-size: 12px;
+  width: 140px;
+}	
+.ride_trail .ex_black h2 {
+  font-size: 14px;
+}
+.ride_trail .inner {
+  padding: 60px 0 30px;
+}
+.ride_trail .inner .form-group .input-group input {
+  font-size: 11px;
+}
+.btn.btn-mdb-color.btn-rounded.nextBtn-2.float-right {
+  font-size: 14px;
+}
+.btn.btn-mdb-color.btn-rounded.prevBtn-2.float-left {
+  font-size: 14px;
+  padding: 7px 30px;
+}
+.billing_addrs h4 {
+  font-size: 15px;
+}	
+.billing_addrs a {
+   font-size: 12px;
+}
+#owl-demo .item img {
+  height: auto;
+  width: auto;
+}
+.ride_trail #demo .item .inner h3 {
+  font-size: 15px;
+}	
+/**/
+.spin_move .children_count {
+  display: none;
+}
+.switch_puff .label-switch.switch-primary {
+  margin-top: 20px;
+}
+.ride_trail .inner .move_btn .skip_btn {
+  padding: 5px 20px;
+}
+.btn.btn-success.btn-rounded.float-right {
+  font-size: 16px;
+  padding: 5px 50px;
+}
+
+}
+
+
+@media (min-width:640px) and (max-width:767px) {
+.ride_trail .main_div {
+  max-width: 97%;
+}
+.ride_trail #demo .item .inner h3 {
+  font-size: 14px;
+  font-weight: 600;
+  height: 60px;
+}
+
+}
+
+@media (min-width:768px) and (max-width:991px) {
+.ride_trail .main_div {
+  max-width: 80%;
+}
+.ride_trail #demo .item .inner h3 {
+  font-size: 14px;
+  font-weight: 600;
+  height: 60px;
+}
+}
+
+@media (min-width:992px) and (max-width:1199px) {
+.ride_trail .main_div {
+  max-width: 70%;
+}
+.ride_trail #demo .item .inner h3 {
+  font-size: 14px;
+  font-weight: 600;
+  height: 60px;
+}
+
+}
+
+/*Bhavna's CSS*/
+.disable {
+  background-color: #ccc;
+}
+.disable a {
+  background-color: #ccc !important;
+  border: 1px solid #b3b3b3 !important;
+  color: #ffffff !important;
+}
+.currentactive {
+  background-color: #88c63f !important;
+  border: none !important;
+  width: 10px !important;
+}
+.currentactive a {
+  color: #ffffff !important;
+    padding: 0 !important;
+}
+
+.prevactive {
+  background-color: #4dadd2 !important;
+  pointer-events: none;
+  border: none !important;
+}
+.steps-step-2 a {
+  pointer-events: none;
+}
+.btndisable {
+  background-color: gray !important;
+  color: #fff;
+  pointer-events: none;
+  display: none !important;
+}
+.spnper {
+  color: #fff;
+  font-family: roboto;
+  font-weight: 500;
+  margin-left: -5px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	
